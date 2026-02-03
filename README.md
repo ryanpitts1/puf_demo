@@ -1,6 +1,6 @@
-# Welcome to your Expo app 👋
+# PUF Demo
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This is an [Expo](https://expo.dev) project that uses **Wix React Native Navigation** (RNN) for native navigation with bottom tabs.
 
 ## Get started
 
@@ -10,20 +10,23 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npm install
    ```
 
-2. Start the app
+2. **Native setup (required for RNN)**
+   See [RNN_SETUP.md](./RNN_SETUP.md) for linking RNN and running on iOS/Android.
+
+3. Start the dev server
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. Run on a device/simulator (development build; Expo Go does not support RNN):
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+   ```bash
+   npx expo run:ios
+   npx expo run:android
+   ```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Navigation is configured in **index.tsx** (screen registration and root layout). Screens live in **screens/**.
 
 ## Get a fresh project
 
